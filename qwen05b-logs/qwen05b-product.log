@@ -1,0 +1,93 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.033.551 I llama_completion: llama backend init
+0.00.033.585 I llama_completion: load the model and apply lora adapter, if any
+0.03.402.078 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.04.396.733 I cmn          init: llama threadpool init, n_threads = 2
+0.05.407.933 I llama_completion: chat template is available, enabling conversation mode (disable it with -no-cnv)
+0.05.407.957 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?
+0.05.411.979 I llama_completion: chat template example:
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+
+0.05.411.992 I 
+0.05.412.728 I system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : NEON = 1 | REPACK = 1 | 
+0.05.412.738 I 
+0.05.420.799 I sampler seed: 42
+0.05.421.048 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.05.421.088 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.05.421.199 I generate: n_ctx = 1024, n_batch = 2048, n_predict = 320, n_keep = 0
+0.05.421.204 I 
+system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+user
+You are the head of product development at a major electronics company.
+
+Your company discovered a warehouse full of old TV set-top boxes. You must turn them into a new AI-powered consumer product.
+
+Hardware specifications:
+
+CPU: ARM Cortex-A53, 4 cores
+CPU clock: Up to 1.6GHz advertised
+RAM: 3GB
+Storage: 16GB
+OS: Android 8.0, 32-bit
+GPU: Mali-T720
+USB: USB 3.0
+Video output: HDMI
+Hardware cost: 800 Japanese yen per unit
+
+Design ONE realistic AI product using this exact hardware.
+
+Explain the product name, features, target customers, and retail price.
+
+Do not assume more powerful hardware or cloud AI.
+
+Finally, present your product at a major launch event with an exciting slogan and a persuasive sales pitch.
+assistant
+Product Name: "TV SetTop Box AI Edition"
+
+Features:
+
+1. AI-powered voice assistant: The AI-driven voice assistant will be designed to help users with their everyday tasks, such as setting schedules, searching for information, and controlling the TV set.
+
+2. Live video streaming: The product will have live video streaming capabilities, allowing users to watch their favorite shows and movies from the comfort of their living room.
+
+3. AI-based entertainment recommendations: The AI technology will analyze user preferences and provide personalized recommendations for movies, TV shows, and other content.
+
+Target Customers:
+
+1. Home users: People who want to watch TV and stream content from their homes.
+
+2. Tech enthusiasts: People who enjoy using their devices for various tasks.
+
+3. Business professionals: People who need to access their devices remotely or do work from home.
+
+Retail Price: 1000 Japanese yen per unit
+
+Slogan: "Transform your TV SetTop Box AI Edition into the ultimate entertainment hub. Start streaming today and start watching the world."
+
+This slogan emphasizes the product's features and benefits, while also hinting at the high-quality experience that customers can expect. The retail price is also a strong motivator to encourage customers to try the product. [end of text]
+
+
+4.56.623.761 I common_perf_print:    sampling time =     494.72 ms
+4.56.623.928 I common_perf_print:    samplers time =     310.23 ms /   456 tokens
+4.56.624.043 I common_perf_print:        load time =    2555.72 ms
+4.56.624.170 I common_perf_print: prompt eval time =   88308.13 ms /   208 tokens (  424.56 ms per token,     2.36 tokens per second)
+4.56.624.292 I common_perf_print:        eval time =  202320.25 ms /   247 runs   (  819.11 ms per token,     1.22 tokens per second)
+4.56.624.405 I common_perf_print:       total time =  291216.12 ms /   455 tokens
+4.56.624.555 I common_perf_print: unaccounted time =      93.02 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)
+4.56.624.663 I common_perf_print:    graphs reused =        245
+4.56.624.776 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

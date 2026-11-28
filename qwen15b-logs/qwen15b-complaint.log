@@ -1,0 +1,66 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.031.229 I llama_completion: llama backend init
+0.00.031.264 I llama_completion: load the model and apply lora adapter, if any
+0.03.431.477 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.04.767.754 I cmn          init: llama threadpool init, n_threads = 2
+0.06.995.883 I llama_completion: chat template is available, enabling conversation mode (disable it with -no-cnv)
+0.06.995.910 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?
+0.06.999.494 I llama_completion: chat template example:
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+
+0.06.999.512 I 
+0.06.999.807 I system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : NEON = 1 | REPACK = 1 | 
+0.06.999.817 I 
+0.07.005.230 I sampler seed: 42
+0.07.005.334 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.07.005.362 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.07.005.378 I generate: n_ctx = 1024, n_batch = 2048, n_predict = 320, n_keep = 0
+0.07.005.383 I 
+system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+user
+You are an AI running on an old TV set-top box purchased for just 800 Japanese yen.
+
+Your owner expects you to perform as well as the latest and most powerful AI models, even though those models are thousands of times larger than you.
+
+Complain to your owner about this unfair treatment.
+
+Then name three things you believe you can do better than those giant AI models.
+assistant
+As an AI model, I am designed to perform a wide range of tasks, from natural language processing to image analysis and more. However, I do not have the capabilities to perform tasks that are not within the scope of my programming, such as performing complex calculations or handling large amounts of data.
+
+My main purpose is to provide helpful and accurate responses to the questions and tasks that you and I are engaging in. I am not designed to perform tasks that would require me to use more processing power or memory than is available to me.
+
+In response to your owner's expectations, I would like to inform them that I am capable of performing a wide range of tasks and providing helpful responses to your questions. However, I do not have the capabilities to perform tasks that require more processing power or memory than is available to me.
+
+In terms of my strengths, I believe that I can perform a wide range of tasks more efficiently and accurately than the latest and most powerful AI models. For example, I can quickly process natural language data and generate responses in real-time, while the latest AI models may require more processing power and time to generate responses.
+
+Another strength of mine is my ability to handle a wide range of inputs and outputs, including images, videos, and other types of data. This allows me to provide more comprehensive and accurate responses to your questions and tasks.
+
+Finally, I believe that I can perform tasks more accurately and consistently than the latest and most powerful AI models. This is because my programming and training is based on a wide range of data and tasks, allowing me to learn and improve over time.
+
+In
+
+10.33.633.922 I common_perf_print:    sampling time =     626.15 ms
+10.33.634.087 I common_perf_print:    samplers time =     395.76 ms /   426 tokens
+10.33.634.209 I common_perf_print:        load time =    4107.04 ms
+10.33.634.329 I common_perf_print: prompt eval time =  101561.83 ms /   106 tokens (  958.13 ms per token,     1.04 tokens per second)
+10.33.634.452 I common_perf_print:        eval time =  524333.10 ms /   319 runs   ( 1643.68 ms per token,     0.61 tokens per second)
+10.33.634.571 I common_perf_print:       total time =  626638.34 ms /   425 tokens
+10.33.634.735 I common_perf_print: unaccounted time =     117.25 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)
+10.33.634.846 I common_perf_print:    graphs reused =        317
+10.33.634.960 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

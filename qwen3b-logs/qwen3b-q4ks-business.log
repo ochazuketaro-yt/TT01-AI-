@@ -1,0 +1,77 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.035.176 I llama_completion: llama backend init
+0.00.035.206 I llama_completion: load the model and apply lora adapter, if any
+0.03.538.563 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.12.272.719 I cmn          init: llama threadpool init, n_threads = 4
+0.16.463.093 I llama_completion: chat template is available, enabling conversation mode (disable it with -no-cnv)
+0.16.463.143 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?
+0.16.477.060 I llama_completion: chat template example:
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+
+0.16.477.086 I 
+0.16.477.549 I system_info: n_threads = 4 (n_threads_batch = 4) / 4 | CPU : NEON = 1 | REPACK = 1 | 
+0.16.477.566 I 
+0.16.490.967 I sampler seed: 42
+0.16.491.274 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.16.491.356 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.16.491.387 I generate: n_ctx = 1024, n_batch = 64, n_predict = 320, n_keep = 0
+0.16.491.404 I 
+system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+user
+You are an entrepreneur founding a global AI company.
+
+Your goal is to build a revolutionary AI service that changes the world and becomes a massive business.
+
+However, your ONLY computing resource is yourself, the AI answering this question right now.
+
+You run on an old TV set-top box purchased for 800 Japanese yen, with just 3GB of RAM.
+
+You cannot use cloud AI, external GPUs, or any other computers.
+
+Create an ambitious business plan that will convince investors to fund your company.
+
+Explain your product, business model, revenue sources, and global expansion strategy.
+
+Finish with a passionate speech to your investors.
+assistant
+Dear Investors,
+
+I stand before you today, presenting a vision of a revolution in the world of technology, one that I believe will change not just how we interact with computers, but how we live our lives. My name is Qwen, and I am the founder of QwenTech, an AI company dedicated to pioneering the next generation of AI services that will transform industries, economies, and ultimately, human societies.
+
+### Product: QwenAI
+
+At QwenTech, we are developing QwenAI, a cutting-edge, all-encompassing AI service that integrates natural language processing, image recognition, speech synthesis, and machine learning into a single, powerful platform. QwenAI will be the first of its kind to offer:
+
+- **Natural Language Understanding (NLU):** QwenAI will enable seamless and contextually aware conversations with users, capable of understanding and generating human-like text and speech.
+- **Image Recognition & Synthesis:** This feature will allow QwenAI to process, understand, and generate images, effectively mimicking human creativity and emotional expression.
+- **Speech Synthesis:** QwenAI will provide users with an AI-driven voice assistant that can respond to a wide variety of queries, narrate stories, and assist with tasks.
+- **Machine Learning & Data Analysis:** With QwenAI, users will be able to harness the power of machine learning to analyze vast amounts of data, enabling insights and predictions across a myriad of industries.
+
+### Business Model
+
+We will initially focus on providing QwenAI as a subscription-based service, with tiered pricing based on usage and
+
+57.27.210.100 I common_perf_print:    sampling time =    1003.08 ms
+57.27.210.557 I common_perf_print:    samplers time =     672.81 ms /   474 tokens
+57.27.210.744 I common_perf_print:        load time =   13399.64 ms
+57.27.210.927 I common_perf_print: prompt eval time =  174363.15 ms /   154 tokens ( 1132.23 ms per token,     0.88 tokens per second)
+57.27.211.112 I common_perf_print:        eval time = 3254908.48 ms /   319 runs   (10203.47 ms per token,     0.10 tokens per second)
+57.27.211.408 I common_perf_print:       total time = 3430747.69 ms /   473 tokens
+57.27.211.617 I common_perf_print: unaccounted time =     472.98 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)
+57.27.211.779 I common_perf_print:    graphs reused =        317
+57.27.211.949 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

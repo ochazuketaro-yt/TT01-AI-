@@ -1,0 +1,55 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.032.199 I llama_completion: llama backend init
+0.00.032.229 I llama_completion: load the model and apply lora adapter, if any
+0.03.558.541 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.05.040.560 I cmn          init: llama threadpool init, n_threads = 4
+0.07.415.106 I llama_completion: chat template is available, enabling conversation mode (disable it with -no-cnv)
+0.07.415.261 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?
+0.07.419.754 I llama_completion: chat template example:
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+
+0.07.419.875 I 
+0.07.420.326 I system_info: n_threads = 4 (n_threads_batch = 4) / 4 | CPU : NEON = 1 | REPACK = 1 | 
+0.07.420.409 I 
+0.07.425.125 I sampler seed: 4294967295
+0.07.425.340 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.07.425.445 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.07.425.526 I generate: n_ctx = 512, n_batch = 64, n_predict = 128, n_keep = 0
+0.07.425.589 I 
+system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+user
+How many times does the letter "r" appear in the word "strawberry"?
+assistant
+To determine how many times the letter "r" appears in the word "strawberry," we can count each occurrence of "r" in the word.
+
+Let's break it down:
+- The word "strawberry" is 9 letters long.
+- The letter "r" appears in the 3rd, 5th, and 8th positions.
+
+So, the letter "r" appears 3 times in the word "strawberry." [end of text]
+
+
+3.00.514.643 I common_perf_print:    sampling time =     195.43 ms
+3.00.514.761 I common_perf_print:    samplers time =     122.41 ms /   142 tokens
+3.00.514.874 I common_perf_print:        load time =    4397.88 ms
+3.00.514.992 I common_perf_print: prompt eval time =   45004.39 ms /    47 tokens (  957.54 ms per token,     1.04 tokens per second)
+3.00.515.150 I common_perf_print:        eval time =  127845.37 ms /    94 runs   ( 1360.06 ms per token,     0.74 tokens per second)
+3.00.515.266 I common_perf_print:       total time =  173099.79 ms /   141 tokens
+3.00.515.382 I common_perf_print: unaccounted time =      54.61 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)
+3.00.515.488 I common_perf_print:    graphs reused =         93
+3.00.515.597 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

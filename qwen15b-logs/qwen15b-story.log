@@ -1,0 +1,57 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.028.802 I llama_completion: llama backend init
+0.00.028.831 I llama_completion: load the model and apply lora adapter, if any
+0.03.511.973 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.04.840.362 I cmn          init: llama threadpool init, n_threads = 2
+0.07.091.920 I llama_completion: chat template is available, enabling conversation mode (disable it with -no-cnv)
+0.07.091.949 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?
+0.07.095.630 I llama_completion: chat template example:
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+
+0.07.095.648 I 
+0.07.095.905 I system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : NEON = 1 | REPACK = 1 | 
+0.07.095.914 I 
+0.07.100.207 I sampler seed: 42
+0.07.100.315 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.07.100.349 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.07.100.365 I generate: n_ctx = 1024, n_batch = 2048, n_predict = 320, n_keep = 0
+0.07.100.371 I 
+system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+user
+Write a short children's story in English beginning with "Once upon a time". The main character is a child who finds a mysterious object. Use simple words and include an ending.
+assistant
+Once upon a time, in a small village nestled among rolling hills, lived a curious little girl named Lily. Lily loved to explore the world around her, but she was always curious about the mysteries that lay beyond the village.
+
+One sunny afternoon, as she was playing near the edge of the woods, she noticed a bright, shimmering object floating in the air. It was unlike anything she had ever seen before. The object seemed to glow with an inner light, and as she approached it, she realized it was a magical crystal.
+
+Lily knew that crystals were rare and powerful, and she was determined to keep the crystal safe. She decided to take it home and share it with her family and friends.
+
+Over the days that followed, Lily and her family were amazed by the crystal's power. It could heal the sick, calm the mind, and even open doors to magical realms. The crystal became a symbol of their village's prosperity and strength, and they all worked together to keep it safe and guarded.
+
+And so, the mysterious object that Lily found became a cherished treasure, a symbol of the magic and wonder that filled the world around her. [end of text]
+
+
+7.02.922.225 I common_perf_print:    sampling time =     462.12 ms
+7.02.922.308 I common_perf_print:    samplers time =     290.95 ms /   297 tokens
+7.02.922.386 I common_perf_print:        load time =    4120.11 ms
+7.02.922.500 I common_perf_print: prompt eval time =   64407.95 ms /    65 tokens (  990.89 ms per token,     1.01 tokens per second)
+7.02.922.585 I common_perf_print:        eval time =  350884.00 ms /   231 runs   ( 1518.98 ms per token,     0.66 tokens per second)
+7.02.922.661 I common_perf_print:       total time =  415830.48 ms /   296 tokens
+7.02.922.743 I common_perf_print: unaccounted time =      76.41 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)
+7.02.922.814 I common_perf_print:    graphs reused =        229
+7.02.922.890 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

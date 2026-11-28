@@ -1,0 +1,54 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.036.433 I llama_completion: llama backend init
+0.00.036.465 I llama_completion: load the model and apply lora adapter, if any
+0.03.558.043 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.12.644.615 I cmn          init: llama threadpool init, n_threads = 4
+0.17.295.546 I llama_completion: chat template is available, enabling conversation mode (disable it with -no-cnv)
+0.17.295.694 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?
+0.17.305.420 I llama_completion: chat template example:
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+
+0.17.305.441 I 
+0.17.305.731 I system_info: n_threads = 4 (n_threads_batch = 4) / 4 | CPU : NEON = 1 | REPACK = 1 | 
+0.17.305.738 I 
+0.17.309.944 I sampler seed: 4294967295
+0.17.310.045 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.17.310.086 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.17.310.102 I generate: n_ctx = 512, n_batch = 64, n_predict = 128, n_keep = 0
+0.17.310.108 I 
+system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+user
+Three computers complete three tasks in three minutes. If six identical computers work in parallel, how long will they take to complete six tasks?
+assistant
+To solve this problem, we need to understand the relationship between the number of computers and the time taken to complete the tasks. Let's break it down step by step.
+
+First, we know that three computers can complete three tasks in three minutes. This means that each computer can complete one task in three minutes. 
+
+Now, if we have six identical computers working in parallel, each computer can still complete one task in three minutes. Since all six computers are working simultaneously, they can complete six tasks in the same amount of time it takes one computer to complete one task.
+
+Therefore, the time taken for six computers to complete six tasks is the
+
+19.26.769.584 I common_perf_print:    sampling time =     370.14 ms
+19.26.769.820 I common_perf_print:    samplers time =     248.90 ms /   184 tokens
+19.26.769.947 I common_perf_print:        load time =   14279.96 ms
+19.26.770.069 I common_perf_print: prompt eval time =   58775.33 ms /    56 tokens ( 1049.56 ms per token,     0.95 tokens per second)
+19.26.770.192 I common_perf_print:        eval time = 1090139.31 ms /   127 runs   ( 8583.77 ms per token,     0.12 tokens per second)
+19.26.770.342 I common_perf_print:       total time = 1149474.43 ms /   183 tokens
+19.26.770.462 I common_perf_print: unaccounted time =     189.64 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)
+19.26.770.572 I common_perf_print:    graphs reused =        126
+19.26.770.686 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

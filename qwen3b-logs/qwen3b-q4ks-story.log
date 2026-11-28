@@ -1,0 +1,62 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.028.189 I llama_completion: llama backend init
+0.00.028.221 I llama_completion: load the model and apply lora adapter, if any
+0.03.460.581 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.05.123.759 I cmn          init: llama threadpool init, n_threads = 4
+0.07.670.585 I llama_completion: chat template is available, enabling conversation mode (disable it with -no-cnv)
+0.07.670.752 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?
+0.07.677.468 I llama_completion: chat template example:
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+
+0.07.677.843 I 
+0.07.678.210 I system_info: n_threads = 4 (n_threads_batch = 4) / 4 | CPU : NEON = 1 | REPACK = 1 | 
+0.07.678.320 I 
+0.07.684.005 I sampler seed: 42
+0.07.684.249 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.07.684.404 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.07.684.509 I generate: n_ctx = 1024, n_batch = 64, n_predict = 320, n_keep = 0
+0.07.684.666 I 
+system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+user
+Write a short children's story in English beginning with "Once upon a time". The main character is a child who finds a mysterious object. Use simple words and include an ending.
+assistant
+Once upon a time, in a small village by the river, there lived a curious child named Lily. Lily loved to explore the woods and the fields near her home. One sunny morning, as she was picking wildflowers, she stumbled upon a small, shiny object nestled in the grass. 
+
+"Isn't this magical?" Lily whispered to herself. She picked up the object, and as she looked closely, she saw that it was a small, blue mirror. The mirror was old and worn, but it seemed to sparkle with a special light.
+
+Lily's curiosity grew. She wondered if the mirror could talk. To her surprise, the mirror spoke in a soft, gentle voice. "Hello, Lily," it said. "I am the Mirror of Miracles. You have found me. I want to share a secret with you."
+
+Lily's heart raced. She had never heard of a mirror that could talk before.
+
+"Tell me the secret!" Lily asked excitedly.
+
+The Mirror of Miracles replied, "If you look into my depths with honesty and kindness, you will find the answers to your deepest wishes and dreams. But beware, for each wish comes with a price, and sometimes, the price is more than what you can give."
+
+Lily thought about the mirror's words. She knew she had many dreams and wishes, but she also knew she could be honest and kind. So, she looked into the mirror and saw her village, her friends, her family, and her own reflection. With a deep breath, she made her wish.
+
+The mirror turned to her
+
+9.24.436.401 I common_perf_print:    sampling time =     662.42 ms
+9.24.440.982 I common_perf_print:    samplers time =     418.62 ms /   385 tokens
+9.24.445.013 I common_perf_print:        load time =    4740.47 ms
+9.24.445.229 I common_perf_print: prompt eval time =   62719.33 ms /    65 tokens (  964.91 ms per token,     1.04 tokens per second)
+9.24.445.363 I common_perf_print:        eval time =  492752.02 ms /   319 runs   ( 1544.68 ms per token,     0.65 tokens per second)
+9.24.445.483 I common_perf_print:       total time =  556774.41 ms /   384 tokens
+9.24.449.723 I common_perf_print: unaccounted time =     640.64 ms /   0.1 %      (total - sampling - prompt eval - eval) / (total)
+9.24.449.923 I common_perf_print:    graphs reused =        318
+9.24.450.050 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

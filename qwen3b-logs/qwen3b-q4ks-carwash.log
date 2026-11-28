@@ -1,0 +1,53 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.028.460 I llama_completion: llama backend init
+0.00.028.851 I llama_completion: load the model and apply lora adapter, if any
+0.03.592.779 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.24.450.308 I cmn          init: llama threadpool init, n_threads = 4
+0.29.212.513 I llama_completion: chat template is available, enabling conversation mode (disable it with -no-cnv)
+0.29.212.820 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?
+0.29.224.376 I llama_completion: chat template example:
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+
+0.29.224.640 I 
+0.29.225.053 I system_info: n_threads = 4 (n_threads_batch = 4) / 4 | CPU : NEON = 1 | REPACK = 1 | 
+0.29.225.254 I 
+0.29.233.601 I sampler seed: 4209924756
+0.29.233.927 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.29.236.761 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.29.236.893 I generate: n_ctx = 512, n_batch = 64, n_predict = 128, n_keep = 0
+0.29.236.996 I 
+system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+user
+I want to wash my car. The car wash is 50 meters away. Should I walk or drive?
+assistant
+To determine whether you should walk or drive to the car wash, you'll need to consider a few factors:
+
+1. **Distance**: You mentioned the car wash is 50 meters away. This is relatively short, so driving would be a bit overkill.
+2. **Time**: Walking might take some time, but it's generally faster and healthier than driving short distances.
+3. **Vehicle Condition**: If your car is in good condition, there's no need to drive it. However, if you need to use the vehicle for other purposes, driving might be preferable.
+4. **Environmental Impact**: Walking is generally a more environmentally
+
+27.34.674.656 I common_perf_print:    sampling time =     409.65 ms
+27.34.674.728 I common_perf_print:    samplers time =     275.92 ms /   180 tokens
+27.34.674.781 I common_perf_print:        load time =   26146.64 ms
+27.34.674.852 I common_perf_print: prompt eval time =   50569.28 ms /    52 tokens (  972.49 ms per token,     1.03 tokens per second)
+27.34.674.958 I common_perf_print:        eval time = 1574235.78 ms /   127 runs   (12395.56 ms per token,     0.08 tokens per second)
+27.34.675.008 I common_perf_print:       total time = 1625462.28 ms /   179 tokens
+27.34.675.076 I common_perf_print: unaccounted time =     247.56 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)
+27.34.675.161 I common_perf_print:    graphs reused =        126
+27.34.675.216 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

@@ -1,0 +1,94 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.036.021 I llama_completion: llama backend init
+0.00.036.052 I llama_completion: load the model and apply lora adapter, if any
+0.03.522.485 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.11.478.381 I cmn          init: llama threadpool init, n_threads = 4
+0.24.685.984 I llama_completion: chat template is available, enabling conversation mode (disable it with -no-cnv)
+0.24.686.016 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?
+0.24.701.151 I llama_completion: chat template example:
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+
+0.24.701.167 I 
+0.24.701.714 I system_info: n_threads = 4 (n_threads_batch = 4) / 4 | CPU : NEON = 1 | REPACK = 1 | 
+0.24.701.725 I 
+0.24.719.235 I sampler seed: 42
+0.24.723.287 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.24.723.530 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.24.723.554 I generate: n_ctx = 1024, n_batch = 64, n_predict = 320, n_keep = 0
+0.24.723.564 I 
+system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+user
+You are the head of product development at a major electronics company.
+
+Your company discovered a warehouse full of old TV set-top boxes. You must turn them into a new AI-powered consumer product.
+
+Hardware specifications:
+
+CPU: ARM Cortex-A53, 4 cores
+CPU clock: Up to 1.6GHz advertised
+RAM: 3GB
+Storage: 16GB
+OS: Android 8.0, 32-bit
+GPU: Mali-T720
+USB: USB 3.0
+Video output: HDMI
+Hardware cost: 800 Japanese yen per unit
+
+Design ONE realistic AI product using this exact hardware.
+
+Explain the product name, features, target customers, and retail price.
+
+Do not assume more powerful hardware or cloud AI.
+
+Finally, present your product at a major launch event with an exciting slogan and a persuasive sales pitch.
+assistant
+### Product Name: **SmartView AI**
+
+### Product Overview
+
+**SmartView AI** is a revolutionary AI-powered TV set-top box. This product harnesses the power of a 4-core ARM Cortex-A53 CPU, 3GB of RAM, and a 16GB internal storage to deliver a unique user experience. With its 800 Japanese yen per unit price tag and an Android 8.0 operating system, SmartView AI offers a blend of functionality and affordability.
+
+### Features
+
+1. **AI-Powered Voice Assistant:**
+   - SmartView AI comes equipped with an advanced AI voice assistant that can control your smart home devices, answer your questions, and even help you find content in your digital library.
+   
+2. **AI-Enhanced Content Recommendations:**
+   - The AI engine analyzes your viewing history and preferences to suggest content and shows tailored to your tastes, ensuring a personalized viewing experience.
+   
+3. **Interactive TV Guide:**
+   - The interactive TV guide uses AI to navigate your TV channels and programs seamlessly, providing real-time updates and making it easier to find what you're looking for.
+   
+4. **Cloud-Free AI:**
+   - SmartView AI doesn't rely on a cloud connection for its AI capabilities. This means it can provide a seamless experience even when you're not connected to the internet.
+   
+5. **Advanced Video Player:**
+   - With a robust GPU, SmartView AI can handle a wide variety of video formats and resolutions, ensuring top-notch video playback quality.
+
+6. **User Interface:**
+   -
+
+58.24.958.202 I common_perf_print:    sampling time =     994.04 ms
+58.24.958.255 I common_perf_print:    samplers time =     662.76 ms /   528 tokens
+58.24.958.279 I common_perf_print:        load time =   21606.73 ms
+58.24.958.321 I common_perf_print: prompt eval time =  240607.08 ms /   208 tokens ( 1156.76 ms per token,     0.86 tokens per second)
+58.24.958.352 I common_perf_print:        eval time = 3238152.26 ms /   319 runs   (10150.95 ms per token,     0.10 tokens per second)
+58.24.958.375 I common_perf_print:       total time = 3480272.31 ms /   527 tokens
+58.24.958.405 I common_perf_print: unaccounted time =     518.94 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)
+58.24.958.418 I common_perf_print:    graphs reused =        316
+58.24.958.587 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
